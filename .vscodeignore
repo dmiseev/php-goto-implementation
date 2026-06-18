@@ -1,0 +1,5 @@
+.gitignore
+.github/**
+install.sh
+*.vsix
+.DS_Store

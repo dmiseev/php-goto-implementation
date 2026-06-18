@@ -1,0 +1,30 @@
+{
+  "name": "php-goto-implementation",
+  "displayName": "PHP Go to Implementation",
+  "description": "PHPStorm-style jump between PHP interfaces and implementing classes (regex-based, no LSP needed)",
+  "version": "0.0.1",
+  "publisher": "local",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dmiseev/php-goto-implementation"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onLanguage:php"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "phpGotoImpl.goToImplementation",
+        "title": "PHP: Go to Implementation"
+      }
+    ]
+  }
+}
